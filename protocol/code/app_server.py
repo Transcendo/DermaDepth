@@ -802,7 +802,7 @@ INDEX_HTML = """<!DOCTYPE html>
   </div>
 </div>
 <footer>
-  <b>License:</b> <a href="/license">MIT License</a> (free and open access for all academic and non-commercial use; source &amp; OCI Docker container archived at <a href="https://github.com/Transcendo/med-workspace" target="_blank" rel="noopener">GitHub</a>).<br/>
+  <b>License:</b> <a href="/license">MIT License</a> (free and open access for all academic and non-commercial use; source &amp; OCI Docker container archived at <a href="https://github.com/Transcendo/DermaDepth" target="_blank" rel="noopener">GitHub</a>).<br/>
   <b>Privacy &amp; Zero-Cookie Policy:</b> No login, registration, email address, or tracking/third-party cookies are used. Uploaded datasets are processed ephemerally in private unguessable job UUIDs, never shared with third parties, and automatically evicted from the bounded in-memory ring buffer.<br/>
   Plastic Surgery Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, China.
 </footer>
