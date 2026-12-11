@@ -1,0 +1,4 @@
+{$DERMADEPTH_DOMAIN::80} {
+    encode zstd gzip
+    reverse_proxy dermadepth-web:8000
+}

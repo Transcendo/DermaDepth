@@ -1,0 +1,240 @@
+{
+  "manifest_version": "1.0.0",
+  "locked_date": "2026-12-09",
+  "project": "DermaDepth",
+  "total_estimated_matrix_mb": 1784.1,
+  "quarantined_smoke_cohort": "GSE308929",
+  "web_demos": [
+    {
+      "demo_id": "demo1_acute_wound_visium",
+      "cohort_id": "GSE241124",
+      "description": "Longitudinal human acute skin wound Day 0/1/7/30 (10x Visium)"
+    },
+    {
+      "demo_id": "demo2_keloid_xenium",
+      "cohort_id": "GSE341250",
+      "description": "Multi-ancestry human keloid single-cell in situ slice (10x Xenium 360g)"
+    },
+    {
+      "demo_id": "demo3_pmma_microsphere_xenium",
+      "cohort_id": "GSE350895",
+      "description": "Human dermal Collagen/PMMA aesthetic microsphere remodeling (10x Xenium)"
+    }
+  ],
+  "cohorts": [
+    {
+      "cohort_id": "GSE206621",
+      "dataset_card": "datasets/geo-gse206621-human-oral-mucosa-visium/README.md",
+      "continuum_state": "State_I_Scarless_Oral_Mucosa",
+      "platform": "10x_Visium",
+      "n_sections": 8,
+      "matrix_mb": 127.5,
+      "fetch_mode": "direct_tar",
+      "partition_role": "confirmatory_loco",
+      "binary_fibrosis_label": 0,
+      "citation_doi": "10.7554/eLife.81525"
+    },
+    {
+      "cohort_id": "GSE297924",
+      "dataset_card": "datasets/geo-gse297924-human-gingiva-spatial/README.md",
+      "continuum_state": "State_I_Scarless_Oral_Mucosa",
+      "platform": "Spatial_SingleCell",
+      "n_sections": 4,
+      "matrix_mb": 58.0,
+      "fetch_mode": "direct_tar",
+      "partition_role": "confirmatory_loco",
+      "binary_fibrosis_label": 0,
+      "citation_doi": "10.1038/s41368-026-00464-1"
+    },
+    {
+      "cohort_id": "CELLxGENE_Ganier2024_Normal",
+      "dataset_card": "datasets/cellxgene-ganier2024-human-skin-visium/README.md",
+      "continuum_state": "State_II_Healthy_MultiSite_Skin",
+      "platform": "10x_Visium",
+      "n_sections": 22,
+      "matrix_mb": 380.0,
+      "fetch_mode": "cellxgene_h5ad_exclude_bcc",
+      "partition_role": "confirmatory_loco",
+      "binary_fibrosis_label": 0,
+      "cluster_key_rule": "composite_sex_age_anatomical_region",
+      "citation_doi": "10.1073/pnas.2313326120"
+    },
+    {
+      "cohort_id": "GSE308929",
+      "dataset_card": "datasets/geo-gse308929-human-skin-visiumhd/README.md",
+      "continuum_state": "State_II_Healthy_MultiSite_Skin",
+      "platform": "10x_Visium_HD",
+      "n_sections": 2,
+      "matrix_mb": 78.0,
+      "fetch_mode": "per_gsm_h5_parquet",
+      "partition_role": "quarantined_day1_smoke_and_subcellular_geometry",
+      "binary_fibrosis_label": null,
+      "citation_doi": "10.1016/j.jid.2026.06.1282"
+    },
+    {
+      "cohort_id": "GSE354492",
+      "dataset_card": "datasets/geo-gse354492-human-skin-pws-visiumhd/README.md",
+      "continuum_state": "State_II_Healthy_MultiSite_Skin",
+      "platform": "10x_Visium_HD",
+      "n_sections": 2,
+      "matrix_mb": 160.0,
+      "fetch_mode": "per_gsm_8um_16um_h5_skip_tiff",
+      "partition_role": "external_subcellular_vascular_depth_eval",
+      "binary_fibrosis_label": null,
+      "citation_doi": null
+    },
+    {
+      "cohort_id": "GSE241124",
+      "dataset_card": "datasets/geo-gse241124-human-wound-healing-visium/README.md",
+      "continuum_state": "State_III_Longitudinal_Acute_Wound",
+      "platform": "10x_Visium",
+      "n_sections": 16,
+      "n_donor_clusters": 4,
+      "matrix_mb": 228.7,
+      "fetch_mode": "direct_tar_plus_metadata",
+      "partition_role": "confirmatory_longitudinal_and_day0_day30_loco",
+      "cluster_key_rule": "volunteer_donor_id",
+      "citation_doi": "10.1016/j.stem.2024.11.013"
+    },
+    {
+      "cohort_id": "GSE313808",
+      "dataset_card": "datasets/geo-gse313808-human-chronic-wound-xenium/README.md",
+      "continuum_state": "State_IV_Chronic_Biofilm_Ulcer",
+      "platform": "10x_Xenium",
+      "n_sections": 2,
+      "matrix_mb": 35.0,
+      "fetch_mode": "http_range_tar_h5_parquet_skip_ometiff",
+      "partition_role": "exploratory_zeroshot_arrest_pole",
+      "binary_fibrosis_label": null,
+      "citation_doi": null
+    },
+    {
+      "cohort_id": "GSE341250",
+      "dataset_card": "datasets/geo-gse341250-human-keloid-multiancestry-xenium/README.md",
+      "continuum_state": "State_V_Pathological_Scarring_Fibrosis",
+      "platform": "10x_Xenium_360g",
+      "n_sections": 4,
+      "n_cells_qc": 127333,
+      "matrix_mb": 11.7,
+      "fetch_mode": "http_range_tar_h5_parquet_skip_ometiff",
+      "partition_role": "confirmatory_loco_and_ancestry_fairness",
+      "binary_fibrosis_label": "donor_group_specific",
+      "citation_doi": null
+    },
+    {
+      "cohort_id": "GSE307504",
+      "dataset_card": "datasets/geo-gse307504-human-pathologic-scar-visium/README.md",
+      "continuum_state": "State_V_Pathological_Scarring_Fibrosis",
+      "platform": "10x_Visium",
+      "n_sections": 2,
+      "matrix_mb": 72.5,
+      "fetch_mode": "per_gsm_spaceranger_tar_skip_6gb_seurat",
+      "partition_role": "confirmatory_loco",
+      "binary_fibrosis_label": 1,
+      "citation_doi": null
+    },
+    {
+      "cohort_id": "GSE325137",
+      "dataset_card": "datasets/geo-gse325137-human-keloid-regression-visium/README.md",
+      "continuum_state": "State_V_Pathological_Scarring_Fibrosis",
+      "platform": "10x_Visium",
+      "n_sections": 4,
+      "matrix_mb": 88.2,
+      "fetch_mode": "per_gsm_st_only_GSM9596633_to_636",
+      "partition_role": "confirmatory_loco_and_regression_reversal",
+      "binary_fibrosis_label": "stage_specific",
+      "citation_doi": null
+    },
+    {
+      "cohort_id": "GSE181297",
+      "dataset_card": "datasets/geo-gse181297-human-keloid-visium/README.md",
+      "continuum_state": "State_V_Pathological_Scarring_Fibrosis",
+      "platform": "10x_Visium",
+      "n_sections": 4,
+      "matrix_mb": 45.0,
+      "fetch_mode": "per_gsm_st_only_GSM5494440_41_GSM5772310_11",
+      "partition_role": "confirmatory_loco",
+      "binary_fibrosis_label": "sample_specific",
+      "citation_doi": "10.1016/j.jid.2022.01.017"
+    },
+    {
+      "cohort_id": "GSE227632",
+      "dataset_card": "datasets/geo-gse227632-human-alopecia-visium/README.md",
+      "continuum_state": "State_V_Pathological_Scarring_Fibrosis",
+      "platform": "10x_Visium_Transverse",
+      "n_sections": 8,
+      "matrix_mb": 49.7,
+      "fetch_mode": "direct_tar_split_connected_biopsy_cores",
+      "partition_role": "confirmatory_loco_and_lpp_vs_aa_specificity",
+      "binary_fibrosis_label": "core_specific_LPP1_AA0_HC0",
+      "citation_doi": "10.1126/sciimmunol.adh0152"
+    },
+    {
+      "cohort_id": "GSE324954",
+      "dataset_card": "datasets/geo-gse324954-human-scleroderma-visiumhd-scrna/README.md",
+      "continuum_state": "State_V_Pathological_Scarring_Fibrosis",
+      "platform": "10x_Visium_HD_SingleCell",
+      "n_sections": 12,
+      "n_donor_clusters": 9,
+      "n_cells_qc": 28088,
+      "matrix_mb": 53.2,
+      "fetch_mode": "series_suppl_st_rds_only",
+      "partition_role": "confirmatory_loco_and_asct_longitudinal",
+      "cluster_key_rule": "strip_timepoint_suffix_patient_id",
+      "binary_fibrosis_label": 1,
+      "citation_doi": null
+    },
+    {
+      "cohort_id": "GSE312129",
+      "dataset_card": "datasets/geo-gse312129-human-early-ssc-visium/README.md",
+      "continuum_state": "State_V_Pathological_Scarring_Fibrosis",
+      "platform": "10x_Visium_CytAssist",
+      "n_sections": 14,
+      "n_donor_clusters": 14,
+      "matrix_mb": 65.0,
+      "fetch_mode": "per_gsm_GSM9338171_to_184_skip_110gb_atac",
+      "partition_role": "confirmatory_loco",
+      "binary_fibrosis_label": "sample_specific_SSC1_HC0",
+      "citation_doi": "10.1172/jci.insight.198954"
+    },
+    {
+      "cohort_id": "GSE333711",
+      "dataset_card": "datasets/geo-gse333711-human-morphea-visium/README.md",
+      "continuum_state": "State_V_Pathological_Scarring_Fibrosis",
+      "platform": "10x_Visium",
+      "n_sections": 14,
+      "n_donor_clusters": 9,
+      "matrix_mb": 211.6,
+      "fetch_mode": "direct_tar_skip_1gb_integrated_rds",
+      "partition_role": "confirmatory_loco",
+      "cluster_key_rule": "strip_a_b_region_suffix_patient_id",
+      "binary_fibrosis_label": 1,
+      "citation_doi": null
+    },
+    {
+      "cohort_id": "GSE350895",
+      "dataset_card": "datasets/geo-gse350895-human-skin-pmma-fibroblast-xenium/README.md",
+      "continuum_state": "State_VI_Injectable_Microsphere_Remodeling",
+      "platform": "10x_Xenium_411g",
+      "n_sections": 3,
+      "matrix_mb": 12.0,
+      "fetch_mode": "per_gsm_h5_parquet_skip_26gb_ometiff",
+      "partition_role": "exploratory_translational_case_demo3",
+      "binary_fibrosis_label": null,
+      "citation_doi": "10.1016/j.jid.2026.10.040"
+    },
+    {
+      "cohort_id": "CELLxGENE_SoleBoldo2020_scRNA",
+      "dataset_card": "datasets/cellxgene-soleboldo2020-human-skin-scrna/README.md",
+      "continuum_state": "Paired_scRNA_Reference",
+      "platform": "10x_Chromium_scRNA",
+      "n_sections": 5,
+      "n_cells_qc": 15457,
+      "matrix_mb": 99.3,
+      "fetch_mode": "cellxgene_h5ad",
+      "partition_role": "scrna_to_depth_ot_projection_prior",
+      "binary_fibrosis_label": null,
+      "citation_doi": "10.1038/s42003-020-0922-4"
+    }
+  ]
+}

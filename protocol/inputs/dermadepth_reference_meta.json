@@ -1,0 +1,92 @@
+{
+  "version": "1.1.0-real-16cohort",
+  "n_training_clusters": 69,
+  "n_cohorts": 11,
+  "youden_cut": 0.685,
+  "conformal_q95": 1.7983,
+  "std_coefs": [
+    2.720112,
+    0.826488,
+    -0.328902
+  ],
+  "clf_intercept": 0.372643,
+  "mu_f": [
+    -0.061637,
+    -0.0,
+    0.0
+  ],
+  "sd_f": [
+    0.726944,
+    0.803124,
+    0.273035
+  ],
+  "orth_b2": [
+    0.568551,
+    0.711325
+  ],
+  "orth_b3": [
+    -0.000964,
+    0.101122,
+    -0.260103
+  ],
+  "platt_coef": 0.536257,
+  "platt_intercept": -0.020026,
+  "pole_weights": {
+    "Scarless_Oral_Mucosa": [
+      0.08652,
+      0.10642,
+      0.11359,
+      0.11151,
+      0.10656,
+      0.1032,
+      0.1022,
+      0.10056,
+      0.0931,
+      0.07634
+    ],
+    "Homeostatic_Skin": [
+      0.10859,
+      0.12941,
+      0.13236,
+      0.12301,
+      0.11022,
+      0.09921,
+      0.09044,
+      0.08168,
+      0.07026,
+      0.05484
+    ],
+    "Keloid_Hypertrophic_Scar": [
+      0.05938,
+      0.07282,
+      0.07928,
+      0.0831,
+      0.08969,
+      0.10183,
+      0.11866,
+      0.13447,
+      0.13864,
+      0.12212
+    ],
+    "Scleroderma_Fibrosis": [
+      0.07624,
+      0.09445,
+      0.1048,
+      0.11034,
+      0.1137,
+      0.11468,
+      0.11212,
+      0.10537,
+      0.0934,
+      0.0749
+    ]
+  },
+  "pole_names": [
+    "Scarless_Oral_Mucosa",
+    "Homeostatic_Skin",
+    "Keloid_Hypertrophic_Scar",
+    "Scleroderma_Fibrosis",
+    "Acute_Wound_Day7",
+    "PMMA_Microsphere_Remodeling"
+  ]
+}
